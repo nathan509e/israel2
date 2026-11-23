@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Band from './components/Band';
 import PainPoints from './components/PainPoints';
 import Work from './components/Work';
+import Gallery from './components/Gallery';
 import Services from './components/Services';
 import About from './components/About';
 import FinalCTA from './components/FinalCTA';
@@ -18,6 +19,7 @@ export default function App() {
         <Band />
         <PainPoints />
         <Work />
+        <Gallery />
         <Services />
         <About />
         <FinalCTA />

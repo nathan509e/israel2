@@ -19,6 +19,7 @@ export const instagramUrl = `https://instagram.com/${contact.instagram}`;
 
 export const nav = [
   { label: 'Trabalhos', href: '#trabalhos' },
+  { label: 'Galeria', href: '#galeria' },
   { label: 'Serviços', href: '#servicos' },
   { label: 'Sobre', href: '#sobre' },
   { label: 'Contato', href: '#contato' },
@@ -72,6 +73,19 @@ export const works = [
   { id: 'reel-14', src: '/videos/14.mp4', poster: '/videos/poster-14.jpg', category: 'Institucional', title: 'Arena Finotti', duration: '01:04' },
   { id: 'reel-02', src: '/videos/02.mp4', poster: '/videos/poster-02.jpg', category: 'Bastidores', title: 'Teste de set — ZVE-10 e 23mm', duration: '00:14' },
   { id: 'reel-01', src: '/videos/01.mp4', poster: '/videos/poster-01.jpg', category: 'Bastidores', title: 'Montagem de luz em locação', duration: '00:16' },
+];
+
+export const photos = [
+  { src: '/images/galeria/01.jpg', alt: 'Mulher sorrindo de óculos em evento' },
+  { src: '/images/galeria/02.jpg', alt: 'Palestrante de camisa branca com microfone no palco' },
+  { src: '/images/galeria/03.jpg', alt: 'Mulher com headset durante o evento' },
+  { src: '/images/galeria/04.jpg', alt: 'Mulher de tweed olhando para o lado' },
+  { src: '/images/galeria/05.jpg', alt: 'Palestrante sentado no palco durante painel' },
+  { src: '/images/galeria/06.jpg', alt: 'Mulher sorridente de blazer rosa' },
+  { src: '/images/galeria/07.jpg', alt: 'Homem de óculos e camisa vinho sentado' },
+  { src: '/images/galeria/08.jpg', alt: 'Homem de óculos laranja sorrindo na varanda' },
+  { src: '/images/galeria/09.jpg', alt: 'Palestrante com microfone em preto e branco' },
+  { src: '/images/galeria/10.jpg', alt: 'Mulher rindo à mesa do evento' },
 ];
 
 export const services = [
