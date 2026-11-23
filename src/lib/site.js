@@ -72,7 +72,6 @@ export const works = [
   { id: 'reel-13', src: '/videos/13.mp4', poster: '/videos/poster-13.jpg', category: 'Médicos', title: 'Dr. Samir — 1', duration: '00:37' },
   { id: 'reel-14', src: '/videos/14.mp4', poster: '/videos/poster-14.jpg', category: 'Institucional', title: 'Arena Finotti', duration: '01:04' },
   { id: 'reel-02', src: '/videos/02.mp4', poster: '/videos/poster-02.jpg', category: 'Bastidores', title: 'Teste de set — ZVE-10 e 23mm', duration: '00:14' },
-  { id: 'reel-01', src: '/videos/01.mp4', poster: '/videos/poster-01.jpg', category: 'Bastidores', title: 'Montagem de luz em locação', duration: '00:16' },
 ];
 
 export const photos = [
