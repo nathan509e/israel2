@@ -6,7 +6,7 @@
 // O e-mail é claramente um placeholder do site antigo.
 // ---------------------------------------------------------------------------
 export const contact = {
-  whatsapp: '55199933751228', // <- CONFERIR
+  whatsapp: '5519993751228',
   email: 'contato@israel.com', // <- CONFERIR
   instagram: 'israelbantim.film',
 };
@@ -127,4 +127,16 @@ export const marquee = [
   'Institucional',
   'Eventos',
   'Social Media',
+];
+
+// Opções do campo "nicho" no formulário de orçamento.
+export const niches = [
+  'Médicos e saúde',
+  'Marca pessoal',
+  'Restaurante / Gastronomia',
+  'Barbearia / Beleza',
+  'Eventos',
+  'Institucional / Empresa',
+  'Música / Artista',
+  'Outro',
 ];
