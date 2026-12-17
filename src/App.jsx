@@ -2,6 +2,7 @@ import Nav from './components/Nav';
 import Hero from './components/Hero';
 import Band from './components/Band';
 import PainPoints from './components/PainPoints';
+import ClientsStrip from './components/ClientsStrip';
 import Work from './components/Work';
 import Gallery from './components/Gallery';
 import Services from './components/Services';
@@ -16,6 +17,7 @@ export default function App() {
 
       <main>
         <Hero />
+        <ClientsStrip />
         <Band />
         <PainPoints />
         <Work />

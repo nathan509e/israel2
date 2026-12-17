@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { whatsappUrl, instagramUrl, contact } from '../lib/site';
 import { cascade, riseIn, spring } from '../lib/motion';
@@ -28,6 +29,13 @@ function Beams() {
 }
 
 export default function Hero() {
+  const videoRef = useRef(null);
+
+  // Respeita quem pediu menos movimento: fica parado na capa.
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) videoRef.current?.pause();
+  }, []);
+
   return (
     <section id="topo" className="relative overflow-hidden pb-section pt-[104px]">
       <Beams />
@@ -86,18 +94,18 @@ export default function Hero() {
           transition={{ ...spring, delay: 0.15 }}
           className="relative lg:col-span-6"
         >
-          <div className="relative mx-auto max-w-[540px]">
-            <img
-              src="/images/israel-hero.jpg"
-              alt="Israel Bantim segurando sua câmera"
-              className="w-full rounded-[2rem] object-cover"
-              style={{
-                maskImage:
-                  'radial-gradient(120% 100% at 60% 45%, #000 55%, rgba(0,0,0,0.35) 82%, transparent 100%)',
-                WebkitMaskImage:
-                  'radial-gradient(120% 100% at 60% 45%, #000 55%, rgba(0,0,0,0.35) 82%, transparent 100%)',
-              }}
-              fetchPriority="high"
+          <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[380px]">
+            <video
+              ref={videoRef}
+              className="aspect-[9/16] w-full rounded-[2rem] border border-glow bg-card object-cover shadow-cell"
+              src="/videos/hero-reels.mp4"
+              poster="/videos/poster-hero-reels.jpg"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              aria-label="Reel de Israel Bantim em ação"
             />
 
             {/* Floating credential chip, echoing the reference's overlay cards */}

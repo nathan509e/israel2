@@ -140,3 +140,33 @@ export const niches = [
   'Música / Artista',
   'Outro',
 ];
+
+// ---------------------------------------------------------------------------
+// CLIENTES — logos da faixa que rola sob o hero do portfólio.
+// Arquivos em public/images/clientes/ (PNG com fundo transparente, já recortados
+// nas bordas). A faixa os mostra em branco, esmaecidos, via CSS — por isso não
+// importa a cor original do logo. Para adicionar um: salve o PNG transparente
+// lá e acrescente uma linha abaixo.
+// ---------------------------------------------------------------------------
+export const clients = [
+  { name: 'Arquë Medicina & Estética', logo: '/images/clientes/arque.png' },
+  { name: 'Dr. Leonardo Sardas — Cirurgião da Coluna', logo: '/images/clientes/leonardo-sardas.png' },
+  { name: 'Victor Farinha — Endocrinologista', logo: '/images/clientes/victor-farinha.png' },
+  { name: 'Quiron Ortopedia', logo: '/images/clientes/quiron.png' },
+  { name: 'Dr. Omar Miranda', logo: '/images/clientes/omar-miranda.png' },
+  { name: 'Dr. João Vitor Lima — Neurocirurgia', logo: '/images/clientes/dr-joao.png' },
+  { name: 'Café com Dr. Rolando Gustavo', logo: '/images/clientes/cafe-dr-rolando-gustavo.png' },
+  { name: 'Cliente', logo: '/images/clientes/cr.png' }, // logo com monograma CR — conferir o nome
+  { name: 'Cliente', logo: '/images/clientes/bolhas-azuis.png' }, // logo de bolhas azuis — conferir o nome
+];
+
+// Filtro de nichos do portfólio. `category` precisa bater com o campo
+// `category` dos itens de `works`; nichos sem nenhum vídeo somem sozinhos.
+export const workNiches = [
+  { label: 'Todos', category: null, icon: 'all' },
+  { label: 'Médicos', category: 'Médicos', icon: 'medical' },
+  { label: 'Marca pessoal', category: 'Marca pessoal', icon: 'person' },
+  { label: 'Barbearia', category: 'Barbearia', icon: 'barber' },
+  { label: 'Institucional', category: 'Institucional', icon: 'company' },
+  { label: 'Eventos', category: 'Evento', icon: 'event' },
+];
