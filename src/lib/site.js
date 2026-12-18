@@ -57,21 +57,24 @@ export const painPoints = [
 // e acrescente um objeto nesta lista. O carrossel se ajusta sozinho.
 //
 // Durações medidas nos arquivos com ffprobe — não são estimativas.
+//
+// `audio: true` = o arquivo tem trilha de som e o card mostra o botão de som.
+// Ao trocar um vídeo, mantenha o áudio no MP4 (sem -an) e marque `audio: true`.
 // ---------------------------------------------------------------------------
 export const works = [
   { id: 'reel-03', src: '/videos/03.mp4', poster: '/videos/poster-03.jpg', category: 'Médicos', title: 'Dra. Quisy — 1', duration: '01:15' },
   { id: 'reel-04', src: '/videos/04.mp4', poster: '/videos/poster-04.jpg', category: 'Médicos', title: 'Dra. Quisy — 2', duration: '01:12' },
   { id: 'reel-05', src: '/videos/05.mp4', poster: '/videos/poster-05.jpg', category: 'Marca pessoal', title: 'Hadassa — vídeo 3', duration: '01:24' },
   { id: 'reel-06', src: '/videos/06.mp4', poster: '/videos/poster-06.jpg', category: 'Marca pessoal', title: 'Hadassa — semana 1', duration: '01:09' },
-  { id: 'reel-07', src: '/videos/07.mp4', poster: '/videos/poster-07.jpg', category: 'Institucional', title: 'Ferrari Circus está na cidade', duration: '00:23' },
-  { id: 'reel-08', src: '/videos/08.mp4', poster: '/videos/poster-08.jpg', category: 'Médicos', title: 'Dra. Leonardo', duration: '00:47' },
+  { id: 'reel-07', src: '/videos/07.mp4', poster: '/videos/poster-07.jpg', category: 'Institucional', title: 'Ferrari Circus está na cidade', duration: '00:23', audio: true },
+  { id: 'reel-08', src: '/videos/08.mp4', poster: '/videos/poster-08.jpg', category: 'Médicos', title: 'Dra. Leonardo', duration: '00:47', audio: true },
   { id: 'reel-09', src: '/videos/09.mp4', poster: '/videos/poster-09.jpg', category: 'Médicos', title: 'Dr. Samir — 2', duration: '01:08' },
-  { id: 'reel-10', src: '/videos/10.mp4', poster: '/videos/poster-10.jpg', category: 'Barbearia', title: 'Dr. Barbeiro — cada corte tem história', duration: '00:58' },
+  { id: 'reel-10', src: '/videos/10.mp4', poster: '/videos/poster-10.jpg', category: 'Barbearia', title: 'Dr. Barbeiro — cada corte tem história', duration: '00:58', audio: true },
   { id: 'reel-11', src: '/videos/11.mp4', poster: '/videos/poster-11.jpg', category: 'Médicos', title: 'Dr. Yan', duration: '00:58' },
-  { id: 'reel-12', src: '/videos/12.mp4', poster: '/videos/poster-12.jpg', category: 'Evento', title: 'Evento', duration: '01:59' },
+  { id: 'reel-12', src: '/videos/12.mp4', poster: '/videos/poster-12.jpg', category: 'Evento', title: 'Evento', duration: '01:59', audio: true },
   { id: 'reel-13', src: '/videos/13.mp4', poster: '/videos/poster-13.jpg', category: 'Médicos', title: 'Dr. Samir — 1', duration: '00:37' },
-  { id: 'reel-14', src: '/videos/14.mp4', poster: '/videos/poster-14.jpg', category: 'Institucional', title: 'Arena Finotti', duration: '01:04' },
-  { id: 'reel-02', src: '/videos/02.mp4', poster: '/videos/poster-02.jpg', category: 'Bastidores', title: 'Teste de set — ZVE-10 e 23mm', duration: '00:14' },
+  { id: 'reel-14', src: '/videos/14.mp4', poster: '/videos/poster-14.jpg', category: 'Institucional', title: 'Arena Finotti', duration: '01:04', audio: true },
+  { id: 'reel-02', src: '/videos/02.mp4', poster: '/videos/poster-02.jpg', category: 'Bastidores', title: 'Teste de set — ZVE-10 e 23mm', duration: '00:14', audio: true },
 ];
 
 export const photos = [

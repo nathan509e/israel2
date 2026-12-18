@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import SoundToggle from './SoundToggle';
+import { useSound } from '../lib/sound';
 
 /**
  * A 9:16 footage cell. The frame stays fixed; only the footage scales on hover.
@@ -8,6 +10,7 @@ export default function VideoCell({ work, className = '' }) {
   const ref = useRef(null);
   const videoRef = useRef(null);
   const [visible, setVisible] = useState(false);
+  const sound = useSound(work.id);
 
   useEffect(() => {
     const node = ref.current;
@@ -22,6 +25,11 @@ export default function VideoCell({ work, className = '' }) {
     observer.observe(node);
     return () => observer.disconnect();
   }, []);
+
+  // Muted é controlado aqui (o atributo do React só vale na montagem).
+  useEffect(() => {
+    if (videoRef.current) videoRef.current.muted = !sound.on;
+  }, [sound.on]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -48,6 +56,21 @@ export default function VideoCell({ work, className = '' }) {
           preload="none"
           aria-label={`${work.category} — ${work.title}`}
         />
+
+        {work.audio && (
+          <SoundToggle
+            on={sound.on}
+            className="absolute right-3 top-3 z-10"
+            onClick={() => {
+              const video = videoRef.current;
+              if (video) {
+                video.muted = sound.on;
+                video.play().catch(() => {});
+              }
+              sound.toggle();
+            }}
+          />
+        )}
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-void via-void/60 to-transparent" />
 

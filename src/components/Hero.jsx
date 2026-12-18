@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
+import SoundToggle from './SoundToggle';
+import { useSound } from '../lib/sound';
 import { whatsappUrl, instagramUrl, contact } from '../lib/site';
 import { cascade, riseIn, spring } from '../lib/motion';
 
@@ -30,6 +32,12 @@ function Beams() {
 
 export default function Hero() {
   const videoRef = useRef(null);
+  const sound = useSound('hero');
+
+  // Muted é controlado aqui (o atributo do React só vale na montagem).
+  useEffect(() => {
+    if (videoRef.current) videoRef.current.muted = !sound.on;
+  }, [sound.on]);
 
   // Respeita quem pediu menos movimento: fica parado na capa.
   useEffect(() => {
@@ -106,6 +114,20 @@ export default function Hero() {
               playsInline
               preload="auto"
               aria-label="Reel de Israel Bantim em ação"
+            />
+
+            <SoundToggle
+              labeled
+              on={sound.on}
+              className="absolute right-4 top-4"
+              onClick={() => {
+                const video = videoRef.current;
+                if (video) {
+                  video.muted = sound.on;
+                  video.play().catch(() => {});
+                }
+                sound.toggle();
+              }}
             />
 
             {/* Floating credential chip, echoing the reference's overlay cards */}
